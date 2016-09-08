@@ -1,3 +1,3 @@
 # Welcome to the plat-serv-bvs wiki
 
-[[Sprint Meetings|zz]]
+[[Sprint Meetings|Sprint-Mettings]]
